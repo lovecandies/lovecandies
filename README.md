@@ -129,8 +129,8 @@ contrib  : LeRobot · ManiSkill · RoboTwin · N0-VTLA · FastEmbed
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lovecandies&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B0918&title_color=FF6FB5&icon_color=5EEAD4&text_color=F4EFFF&ring_color=A78BFA" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lovecandies&show_icons=true&include_all_commits=true&hide_border=true&bg_color=FFF7FB&title_color=E0488F&icon_color=0E9F8E&text_color=251B3A&ring_color=7357E0" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lovecandies&show_icons=true&hide_border=true&bg_color=0B0918&title_color=FF6FB5&icon_color=5EEAD4&text_color=F4EFFF&ring_color=A78BFA" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lovecandies&show_icons=true&hide_border=true&bg_color=FFF7FB&title_color=E0488F&icon_color=0E9F8E&text_color=251B3A&ring_color=7357E0" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lovecandies&hide_border=true&background=0B0918&ring=A78BFA&fire=FF6FB5&currStreakNum=F4EFFF&sideNums=F4EFFF&currStreakLabel=5EEAD4&sideLabels=A79FC8&dates=6E6694" />
