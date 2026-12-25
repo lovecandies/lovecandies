@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Lcandies · Java Backend × Agent Engineering × Embodied AI">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B0918"/><stop offset="1" stop-color="#171233"/>
+  </linearGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF6FB5"/>
+    <stop offset="0.55" stop-color="#A78BFA"/>
+    <stop offset="1" stop-color="#5EEAD4"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.65"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="g1"><stop offset="0" stop-color="#FF6FB5" stop-opacity="0.55"/><stop offset="1" stop-color="#FF6FB5" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop offset="0" stop-color="#5EEAD4" stop-opacity="0.55"/><stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g3"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.55"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#2A2350"/>
+  </pattern>
+  <clipPath id="frame"><rect width="1200" height="420" rx="22"/></clipPath>
+  <clipPath id="titleClip"><text x="60" y="168" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="96" font-weight="800" letter-spacing="-2">Lcandies</text></clipPath>
+  
+  <symbol id="candy" viewBox="-30 -14 60 28" overflow="visible">
+    <path d="M-13 0 L-28 -11 Q-24 0 -28 11 Z" fill="currentColor" opacity="0.55"/>
+    <path d="M13 0 L28 -11 Q24 0 28 11 Z" fill="currentColor" opacity="0.55"/>
+    <ellipse cx="0" cy="0" rx="14" ry="11" fill="currentColor"/>
+    <path d="M-7 -9 Q-2 0 -7 9 M1 -11 Q6 0 1 11" stroke="#0B0918" stroke-width="2.4" fill="none" opacity="0.55"/>
+    <ellipse cx="-5" cy="-5" rx="4" ry="2.2" fill="#FFFFFF" opacity="0.55"/>
+  </symbol>
+  <symbol id="spark" viewBox="-10 -10 20 20" overflow="visible">
+    <path d="M0 -10 Q1.6 -1.6 10 0 Q1.6 1.6 0 10 Q-1.6 1.6 -10 0 Q-1.6 -1.6 0 -10Z" fill="currentColor"/>
+  </symbol>
+  <style>
+    .blink { animation: blink 1.1s steps(2,start) infinite; }
+    @keyframes blink { to { visibility: hidden; } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 74px 54px; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    .line { animation: show .5s ease-out both; }
+    .l1 { animation-delay: .3s; } .l2 { animation-delay: 1.1s; } .l3 { animation-delay: 1.9s; } .l4 { animation-delay: 2.7s; }
+    @keyframes show { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+    .sweep { animation: sweep 5s ease-in-out infinite; }
+    @keyframes sweep { 0% { transform: translateX(-220px); } 60%,100% { transform: translateX(620px); } }
+    .float { animation: float 5s ease-in-out infinite; }
+    .f2 { animation-duration: 6.5s; animation-delay: -2s; } .f3 { animation-duration: 7.5s; animation-delay: -4s; } .f4 { animation-duration: 5.8s; animation-delay: -1s; }
+    @keyframes float { 0%,100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-14px) rotate(8deg); } }
+    .tw { animation: tw 2.6s ease-in-out infinite; }
+    .tw2 { animation-delay: -.9s; } .tw3 { animation-delay: -1.7s; }
+    @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
+    .shoulder { transform-origin: 940px 318px; animation: sh 6s ease-in-out infinite; }
+    @keyframes sh { 0%,100% { transform: rotate(-9deg); } 50% { transform: rotate(12deg); } }
+    .elbow { transform-origin: 940px 196px; animation: el 6s ease-in-out infinite; }
+    @keyframes el { 0%,100% { transform: rotate(20deg); } 50% { transform: rotate(-14deg); } }
+    .wrist { transform-origin: 1058px 196px; animation: wr 6s ease-in-out infinite; }
+    @keyframes wr { 0%,100% { transform: rotate(-11deg); } 50% { transform: rotate(2deg); } }
+    .led { animation: led 1.6s ease-in-out infinite; }
+    @keyframes led { 0%,100% { fill: #5EEAD4; } 50% { fill: #FF6FB5; } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)" opacity="0.9"/>
+  <circle cx="160" cy="70" r="260" fill="url(#g1)"/>
+  <circle cx="1050" cy="330" r="300" fill="url(#g2)"/>
+  <circle cx="700" cy="40" r="220" fill="url(#g3)"/>
+
+  <!-- status pill -->
+  <g font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'PingFang SC',monospace" font-size="14">
+    <rect x="60" y="40" width="292" height="30" rx="15" fill="#120F26" stroke="#2F2860" opacity="0.92"/>
+    <circle class="pulse" cx="80" cy="55" r="5" fill="#5EEAD4"/>
+    <text x="94" y="60" fill="#A79FC8">online · building sweet systems</text>
+  </g>
+
+  <!-- title -->
+  <text x="60" y="168" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="96" font-weight="800" letter-spacing="-2" fill="url(#title)">Lcandies</text>
+  <g clip-path="url(#titleClip)"><g class="sweep"><rect x="0" y="80" width="140" height="110" fill="url(#shine)" transform="skewX(-20)"/></g></g>
+  <text x="62" y="210" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="23" font-weight="600" fill="#F4EFFF">Java Backend <tspan fill="#FF6FB5">×</tspan> Agent Engineering <tspan fill="#5EEAD4">×</tspan> Embodied AI</text>
+  <text x="62" y="242" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="16" fill="#A79FC8">用可靠的后端工程，托起会思考的 Agent 和会动手的机器人。</text>
+
+  <!-- terminal -->
+  <g font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'PingFang SC',monospace" font-size="14.5">
+    <rect x="60" y="266" width="590" height="122" rx="12" fill="#120F26" stroke="#2F2860" opacity="0.94"/>
+    <circle cx="80" cy="284" r="4.5" fill="#FF5F57"/><circle cx="96" cy="284" r="4.5" fill="#FEBC2E"/><circle cx="112" cy="284" r="4.5" fill="#28C840"/>
+    <text x="130" y="289" fill="#6E6694" font-size="12">~/lovecandies — zsh</text>
+    <g class="line l1"><text x="80" y="316"><tspan fill="#FF6FB5">❯</tspan><tspan fill="#F4EFFF"> whoami</tspan><tspan fill="#6E6694">  # lovecandies</tspan></text></g>
+    <g class="line l2"><text x="80" y="338" fill="#5EEAD4">  java-backend · agent-engineer · oss-contributor</text></g>
+    <g class="line l3"><text x="80" y="360"><tspan fill="#FF6FB5">❯</tspan><tspan fill="#F4EFFF"> focus --now</tspan><tspan fill="#A78BFA">  AIOps · RAG · Async · VLA/Robotics</tspan></text></g>
+    <g class="line l4"><text x="80" y="380"><tspan fill="#FF6FB5">❯</tspan> <tspan class="blink" fill="#F4EFFF">▌</tspan></text></g>
+  </g>
+
+  <!-- sparkles -->
+  <use href="#spark" xlink:href="#spark" class="tw" x="700" y="110" width="20" height="20" style="color:#FDE68A"/>
+  <use href="#spark" xlink:href="#spark" class="tw tw2" x="1120" y="70" width="16" height="16" style="color:#FF6FB5"/>
+  <use href="#spark" xlink:href="#spark" class="tw tw3" x="760" y="300" width="14" height="14" style="color:#5EEAD4"/>
+  <use href="#spark" xlink:href="#spark" class="tw" x="1150" y="250" width="12" height="12" style="color:#A78BFA"/>
+
+  <!-- floating candies -->
+  <g class="float" style="transform-origin:780px 160px"><use href="#candy" xlink:href="#candy" x="750" y="146" width="60" height="28" style="color:#FF6FB5"/></g>
+  <g class="float f2" style="transform-origin:1110px 140px"><use href="#candy" xlink:href="#candy" x="1080" y="126" width="60" height="28" style="color:#5EEAD4"/></g>
+  <g class="float f3" style="transform-origin:840px 60px"><use href="#candy" xlink:href="#candy" x="815" y="48" width="50" height="23" style="color:#FDE68A"/></g>
+  <g class="float f4" style="transform-origin:1150px 330px"><use href="#candy" xlink:href="#candy" x="1125" y="318" width="50" height="23" style="color:#A78BFA"/></g>
+
+  <!-- table -->
+  <rect x="800" y="358" width="340" height="6" rx="3" fill="#2F2860"/>
+  <use href="#candy" xlink:href="#candy" x="1010" y="336" width="48" height="22" style="color:#FF6FB5"/>
+  <use href="#candy" xlink:href="#candy" x="1060" y="336" width="48" height="22" style="color:#FDE68A"/>
+
+  <!-- robot arm -->
+  <g>
+    <path d="M898 358 L908 324 Q940 312 972 324 L982 358 Z" fill="#8F87B8"/>
+    <rect x="918" y="336" width="44" height="6" rx="3" fill="#0B0918" opacity="0.4"/>
+    <circle class="led" cx="940" cy="348" r="4"/>
+    <g class="shoulder">
+      <rect x="926" y="190" width="28" height="132" rx="14" fill="#C9C3E6"/>
+      <rect x="934" y="214" width="12" height="84" rx="6" fill="#8F87B8" opacity="0.5"/>
+      <circle cx="940" cy="318" r="17" fill="#8F87B8"/><circle cx="940" cy="318" r="7" fill="#FF6FB5"/>
+      <g class="elbow">
+        <rect x="934" y="182" width="132" height="26" rx="13" fill="#C9C3E6"/>
+        <rect x="960" y="190" width="80" height="10" rx="5" fill="#8F87B8" opacity="0.5"/>
+        <circle cx="940" cy="196" r="15" fill="#8F87B8"/><circle cx="940" cy="196" r="6" fill="#FF6FB5"/>
+        <g class="wrist">
+          <circle cx="1058" cy="196" r="12" fill="#8F87B8"/><circle cx="1058" cy="196" r="4.5" fill="#5EEAD4"/>
+          <rect x="1050" y="204" width="16" height="22" rx="4" fill="#C9C3E6"/>
+          <path d="M1040 226 H1076 V234 H1040 Z" fill="#8F87B8"/>
+          <path d="M1042 234 v20 l6 6 v-26 Z M1074 234 v20 l-6 6 v-26 Z" fill="#C9C3E6"/>
+          <use href="#candy" xlink:href="#candy" x="1032" y="244" width="52" height="24" style="color:#5EEAD4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="419" rx="22" fill="none" stroke="#2F2860"/>
+</svg>
