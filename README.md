@@ -5,11 +5,11 @@
 </picture>
 </p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-journey-dark.svg"><img src="assets/heading-journey-light.svg" width="640" align="absmiddle" alt="01 成长线路 The Journey"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-journey-dark.svg"><img src="assets/heading-journey-light.svg" width="640" align="absmiddle" alt="01 The Journey"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/metro-dark.svg"><img width="100%" src="assets/metro-light.svg" alt="Tianjin University, Electronic Information, B.Eng. 2023–2027 · Baidu backend development intern · Graduate school 2027–"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/metro-dark.svg"><img width="100%" src="assets/metro-light.svg" alt="Tianjin University, Electronic Information, B.Eng. 2023–2027 · Baidu backend development intern · Tianjin University graduate school 2027–, Embodied AI"></picture>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-opensource-dark.svg"><img src="assets/heading-opensource-light.svg" width="640" align="absmiddle" alt="02 开源贡献 Open Source. Click a project to see my PRs"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-opensource-dark.svg"><img src="assets/heading-opensource-light.svg" width="640" align="absmiddle" alt="02 Open Source. Click a project to see my PRs"></picture>
 
 <img src="assets/robot.svg" align="right" width="40%" alt="Robot arm stacking candies">
 
@@ -23,12 +23,12 @@
 
 <a href="https://github.com/neoteai/N0-VTLA/pulls?q=is%3Apr+author%3Alovecandies" title="My N0-VTLA PRs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-n0vtla-dark.svg"><img src="assets/row-n0vtla-light.svg" width="440" alt="N0-VTLA · Safe dataset conversion and input checks"></picture></a>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img src="assets/heading-projects-light.svg" width="640" align="absmiddle" alt="03 代表项目 Featured Projects"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img src="assets/heading-projects-light.svg" width="640" align="absmiddle" alt="03 Featured Projects"></picture>
 
 <a href="https://github.com/lovecandies/AxiomOps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-axiomops-dark.svg"><img src="assets/row-axiomops-light.svg" width="440" alt="AxiomOps · Evidence-driven multi-agent RCA and safe recovery"></picture></a>
 <a href="https://github.com/lovecandies/OmniVID"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-omnivid-dark.svg"><img src="assets/row-omnivid-light.svg" width="440" alt="OmniVID · Long-video AI knowledge platform"></picture></a>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-tech-dark.svg"><img src="assets/heading-tech-light.svg" width="640" align="absmiddle" alt="04 技术糖果罐 Tech Candies"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-tech-dark.svg"><img src="assets/heading-tech-light.svg" width="640" align="absmiddle" alt="04 Tech Candies"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg"><img width="100%" src="assets/tech-light.svg" alt="Tech stack: Java, Spring Boot, MyBatis, MySQL, Redis, RocketMQ, Python, FastAPI, LangGraph, LangChain4j, Qdrant, RAG, PyTorch, LeRobot, ManiSkill, Docker, Linux, Prometheus"></picture>
 
