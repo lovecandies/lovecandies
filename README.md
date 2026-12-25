@@ -15,7 +15,7 @@
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-opensource-dark.svg"><img src="assets/heading-opensource-light.svg" width="640" align="absmiddle" alt="Open Source Contributions. Click a project to see my PRs"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/robot-dark.svg"><img src="assets/robot-light.svg" align="right" width="46%" alt="Robot arm stacking candies"></picture>
+<img src="assets/robot.svg" align="right" width="46%" alt="Robot arm stacking candies">
 
 <a href="https://github.com/huggingface/lerobot/pulls?q=is%3Apr+author%3Alovecandies" title="My LeRobot PRs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-lerobot-dark.svg"><img src="assets/row-lerobot-light.svg" width="440" alt="LeRobot · Eval metrics, rollout recording, resume RNG"></picture></a>
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="270" viewBox="770 114 400 270" role="img" aria-label="Robot arm stacking candies">
+<defs>
+  <symbol id="candy" viewBox="-30 -14 60 28" overflow="visible">
+    <path d="M-13 0 L-28 -11 Q-24 0 -28 11 Z" fill="currentColor" opacity="0.55"/>
+    <path d="M13 0 L28 -11 Q24 0 28 11 Z" fill="currentColor" opacity="0.55"/>
+    <ellipse cx="0" cy="0" rx="14" ry="11" fill="currentColor"/>
+    <path d="M-7 -9 Q-2 0 -7 9 M1 -11 Q6 0 1 11" stroke="#FFFFFF" stroke-width="2.4" fill="none" opacity="0.45"/>
+    <ellipse cx="-5" cy="-5" rx="4" ry="2.2" fill="#FFFFFF" opacity="0.55"/>
+  </symbol>
+  <symbol id="spark" viewBox="-10 -10 20 20" overflow="visible">
+    <path d="M0 -10 Q1.6 -1.6 10 0 Q1.6 1.6 0 10 Q-1.6 1.6 -10 0 Q-1.6 -1.6 0 -10Z" fill="currentColor"/>
+  </symbol>
+  <style>
+    .float { animation: float 5s ease-in-out infinite; } .f2 { animation-duration: 6.5s; animation-delay: -2s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    .tw { animation: tw 2.6s ease-in-out infinite; } .tw2 { animation-delay: -.9s; } .tw3 { animation-delay: -1.7s; }
+    @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
+    .shoulder { transform-origin: 940px 318px; animation: sh 6s ease-in-out infinite; }
+    @keyframes sh { 0%,100% { transform: rotate(-9deg); } 50% { transform: rotate(12deg); } }
+    .elbow { transform-origin: 940px 196px; animation: el 6s ease-in-out infinite; }
+    @keyframes el { 0%,100% { transform: rotate(20deg); } 50% { transform: rotate(-14deg); } }
+    .wrist { transform-origin: 1058px 196px; animation: wr 6s ease-in-out infinite; }
+    @keyframes wr { 0%,100% { transform: rotate(-11deg); } 50% { transform: rotate(2deg); } }
+    .led { animation: led 1.6s ease-in-out infinite; }
+    @keyframes led { 0%,100% { fill: #2CC4B0; } 50% { fill: #F0609F; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+</defs>
+<use href="#spark" xlink:href="#spark" class="tw" x="800" y="140" width="18" height="18" style="color:#F2B530"/>
+<use href="#spark" xlink:href="#spark" class="tw tw2" x="1140" y="128" width="14" height="14" style="color:#F0609F"/>
+<use href="#spark" xlink:href="#spark" class="tw tw3" x="1150" y="270" width="12" height="12" style="color:#2CC4B0"/>
+<g class="float"><use href="#candy" xlink:href="#candy" x="790" y="196" width="52" height="24" style="color:#9479F0"/></g>
+<g class="float f2"><use href="#candy" xlink:href="#candy" x="1100" y="160" width="46" height="21" style="color:#F2B530"/></g>
+<rect x="790" y="358" width="370" height="6" rx="3" fill="#9A92BE"/>
+<rect x="1098" y="300" width="50" height="58" rx="10" fill="#E0579A" fill-opacity="0.08" stroke="#A39CC8" stroke-width="1.5"/>
+<rect x="1104" y="292" width="38" height="9" rx="3" fill="#6E6694"/>
+<use href="#candy" xlink:href="#candy" x="1103" y="334" width="40" height="18" style="color:#F0609F"/><use href="#candy" xlink:href="#candy" x="1103" y="316" width="40" height="18" style="color:#2CC4B0"/>
+<use href="#candy" xlink:href="#candy" x="1000" y="336" width="48" height="22" style="color:#F0609F"/><use href="#candy" xlink:href="#candy" x="1046" y="336" width="48" height="22" style="color:#F2B530"/>
+<path d="M898 358 L908 324 Q940 312 972 324 L982 358 Z" fill="#6E6694"/>
+<circle class="led" cx="940" cy="346" r="4"/>
+<g class="shoulder">
+  <rect x="926" y="190" width="28" height="132" rx="14" fill="#A39CC8"/>
+  <circle cx="940" cy="318" r="17" fill="#6E6694"/><circle cx="940" cy="318" r="7" fill="#F0609F"/>
+  <g class="elbow">
+    <rect x="934" y="182" width="132" height="26" rx="13" fill="#A39CC8"/>
+    <circle cx="940" cy="196" r="15" fill="#6E6694"/><circle cx="940" cy="196" r="6" fill="#F0609F"/>
+    <g class="wrist">
+      <circle cx="1058" cy="196" r="12" fill="#6E6694"/><circle cx="1058" cy="196" r="4.5" fill="#2CC4B0"/>
+      <rect x="1050" y="204" width="16" height="22" rx="4" fill="#A39CC8"/>
+      <path d="M1040 226 H1076 V234 H1040 Z" fill="#6E6694"/>
+      <path d="M1042 234 v20 l6 6 v-26 Z M1074 234 v20 l-6 6 v-26 Z" fill="#A39CC8"/>
+      <use href="#candy" xlink:href="#candy" x="1032" y="244" width="52" height="24" style="color:#2CC4B0"/>
+    </g>
+  </g>
+</g>
+</svg>
