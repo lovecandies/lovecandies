@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="40" viewBox="0 0 300 40" role="img" aria-label="Featured Projects">
+<g transform="translate(1 9) scale(1.0)" fill="none" stroke="#D9578F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></g>
+<text x="36" y="30" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Songti SC','Noto Serif CJK SC',serif" font-size="25" font-weight="700" fill="#2D2A3E">Featured Projects</text>
+
+</svg>

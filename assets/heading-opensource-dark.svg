@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="40" viewBox="0 0 640 40" role="img" aria-label="Open Source Contributions">
+<g transform="translate(1 9) scale(1.0)" fill="none" stroke="#FF86B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" x2="6" y1="9" y2="21"/></g>
+<text x="36" y="30" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Songti SC','Noto Serif CJK SC',serif" font-size="25" font-weight="700" fill="#ECE8F6">Open Source Contributions</text>
+<text x="380" y="29" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12.5" fill="#6D6884" letter-spacing="0.3">Click a project to see my PRs</text>
+</svg>
