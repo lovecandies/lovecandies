@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Timeline: Tianjin University 2023 · Baidu backend intern · B.Eng. 2027 · Graduate school 2027–">
+<defs>
+  <clipPath id="led"><rect x="440" y="16" width="742" height="30" rx="6"/></clipPath>
+  <linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF6FB5"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  
+  <symbol id="candy" viewBox="-30 -14 60 28" overflow="visible">
+    <path d="M-13 0 L-28 -11 Q-24 0 -28 11 Z" fill="currentColor" opacity="0.55"/>
+    <path d="M13 0 L28 -11 Q24 0 28 11 Z" fill="currentColor" opacity="0.55"/>
+    <ellipse cx="0" cy="0" rx="14" ry="11" fill="currentColor"/>
+    <path d="M-7 -9 Q-2 0 -7 9 M1 -11 Q6 0 1 11" stroke="#FFFFFF" stroke-width="2.4" fill="none" opacity="0.45"/>
+    <ellipse cx="-5" cy="-5" rx="4" ry="2.2" fill="#FFFFFF" opacity="0.55"/>
+  </symbol>
+  <symbol id="spark" viewBox="-10 -10 20 20" overflow="visible">
+    <path d="M0 -10 Q1.6 -1.6 10 0 Q1.6 1.6 0 10 Q-1.6 1.6 -10 0 Q-1.6 -1.6 0 -10Z" fill="currentColor"/>
+  </symbol>
+  <style>
+    .train { animation: ride 11s cubic-bezier(.55,.05,.35,1) infinite; }
+    @keyframes ride {
+      0%,8% { transform: translateX(130px); } 28%,36% { transform: translateX(450px); }
+      56%,64% { transform: translateX(770px); } 88%,100% { transform: translateX(1070px); opacity: 1; }
+    }
+    .marq { animation: marq 22s linear infinite; }
+    @keyframes marq { from { transform: translateX(0); } to { transform: translateX(-980px); } }
+    .dash { animation: dash 1.4s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -18; } }
+    .ping { transform-origin: 1070px 150px; animation: ping 2s ease-out infinite; }
+    @keyframes ping { from { transform: scale(1); opacity: .9; } to { transform: scale(2.2); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+</defs>
+<rect x="18" y="16" width="410" height="30" rx="6" fill="#ECE8F6"/>
+<text x="34" y="36" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0D1117">LINE 糖 · Lcandies Line</text>
+<text x="414" y="36" text-anchor="end" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" fill="#0D1117" opacity="0.7">TJU → Baidu → Grad</text>
+<rect x="440" y="16" width="742" height="30" rx="6" fill="#16131F"/>
+<g clip-path="url(#led)" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#FFB547">
+  <g class="marq"><text x="456" y="36" xml:space="preserve">本次列车开往 研究生 · This train is bound for Graduate School · 天津大学 电子信息 → 百度 后端实习 → 下一站 ·     </text><text x="1436" y="36">本次列车开往 研究生 · This train is bound for Graduate School · 天津大学 电子信息 → 百度 后端实习 → 下一站 ·</text></g>
+</g>
+<line x1="130" y1="150" x2="450" y2="150" stroke="#E4405F" stroke-width="9" stroke-linecap="round"/><line x1="450" y1="150" x2="770" y2="150" stroke="#4F7BD9" stroke-width="9" stroke-linecap="round"/><line x1="770" y1="150" x2="1070" y2="150" stroke="#F2A51A" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 16" class="dash"/>
+<g class="train" transform="translate(130 0)">
+  <g transform="translate(-34 116)">
+    <rect x="0" y="0" width="68" height="22" rx="11" fill="url(#tr)"/>
+    <rect x="10" y="5" width="12" height="8" rx="2" fill="#FFFFFF" opacity="0.85"/>
+    <rect x="28" y="5" width="12" height="8" rx="2" fill="#FFFFFF" opacity="0.85"/>
+    <rect x="46" y="5" width="12" height="8" rx="2" fill="#FFFFFF" opacity="0.85"/>
+    <use href="#candy" xlink:href="#candy" x="22" y="-14" width="24" height="11" style="color:#FDE68A"/>
+  </g>
+</g>
+<g>
+  <circle cx="130" cy="150" r="15" fill="#0D1117" stroke="#E4405F" stroke-width="5"/>
+  <rect x="92" y="66" width="76" height="24" rx="12" fill="#E4405F" fill-opacity="0.14"/>
+  <text x="130" y="83" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#E4405F">2023.09</text>
+  <text x="130" y="194" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#ECE8F6">天津大学 · 入学</text>
+  <text x="130" y="216" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Songti SC','Noto Serif CJK SC',serif" font-style="italic" font-size="14.5" fill="#A9A4BC">Tianjin University</text>
+  <text x="130" y="236" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="0.4" fill="#6D6884">电子信息 · B.Eng.</text>
+</g><g>
+  <circle cx="450" cy="150" r="15" fill="#0D1117" stroke="#4F7BD9" stroke-width="5"/><clipPath id="lg1"><rect x="437" y="137" width="26" height="26" rx="13"/></clipPath><image href="data:image/png;base64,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" xlink:href="data:image/png;base64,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" x="437" y="137" width="26" height="26" clip-path="url(#lg1)"/>
+  <rect x="412" y="66" width="76" height="24" rx="12" fill="#4F7BD9" fill-opacity="0.14"/>
+  <text x="450" y="83" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#4F7BD9">实习</text>
+  <text x="450" y="194" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#ECE8F6">百度 · 后端开发</text>
+  <text x="450" y="216" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Songti SC','Noto Serif CJK SC',serif" font-style="italic" font-size="14.5" fill="#A9A4BC">Baidu</text>
+  <text x="450" y="236" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="0.4" fill="#6D6884">Backend Development Intern</text>
+</g><g>
+  <circle cx="770" cy="150" r="15" fill="#0D1117" stroke="#F2A51A" stroke-width="5"/>
+  <rect x="732" y="66" width="76" height="24" rx="12" fill="#F2A51A" fill-opacity="0.14"/>
+  <text x="770" y="83" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#F2A51A">2027.06</text>
+  <text x="770" y="194" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#ECE8F6">本科毕业</text>
+  <text x="770" y="216" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Songti SC','Noto Serif CJK SC',serif" font-style="italic" font-size="14.5" fill="#A9A4BC">B.Eng. Graduated</text>
+  <text x="770" y="236" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="0.4" fill="#6D6884">Electronic Information</text>
+</g><g>
+  <circle class="ping" cx="1070" cy="150" r="15" fill="none" stroke="#F2A51A" stroke-width="3"/><circle cx="1070" cy="150" r="15" fill="#0D1117" stroke="#F2A51A" stroke-width="5"/><circle cx="1070" cy="150" r="6" fill="#F2A51A"/>
+  <rect x="1032" y="66" width="76" height="24" rx="12" fill="#F2A51A" fill-opacity="0.14"/>
+  <text x="1070" y="83" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#F2A51A">2027 –</text>
+  <text x="1070" y="194" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#ECE8F6">研究生 · 下一站</text>
+  <text x="1070" y="216" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Songti SC','Noto Serif CJK SC',serif" font-style="italic" font-size="14.5" fill="#A9A4BC">Graduate School</text>
+  <text x="1070" y="236" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="0.4" fill="#6D6884">next station</text>
+</g>
+</svg>

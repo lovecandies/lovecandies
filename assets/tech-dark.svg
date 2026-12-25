@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="Tech stack: Java, Spring Boot, MyBatis, MySQL, Redis, RocketMQ, Python, FastAPI, LangGraph, LangChain4j, Qdrant, RAG, PyTorch, LeRobot, ManiSkill, Docker, Linux, Prometheus">
+<defs><style>
+  .wob { animation: wob 3.6s ease-in-out infinite; }
+  @keyframes wob { 0%,100% { transform: rotate(-2.5deg) translateY(0); } 50% { transform: rotate(2.5deg) translateY(-3px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style></defs>
+<g transform="translate(339.8 0)"><circle cx="6" cy="22" r="6" fill="#E4405F"/><text x="18" y="27" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" fill="#A9A4BC">后端 Backend</text><circle cx="133.60000000000002" cy="22" r="6" fill="#4F7BD9"/><text x="145.60000000000002" y="27" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" fill="#A9A4BC">Agent LLM Apps</text><circle cx="278.40000000000003" cy="22" r="6" fill="#F2A51A"/><text x="290.40000000000003" y="27" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" fill="#A9A4BC">具身 Robotics</text><circle cx="413.20000000000005" cy="22" r="6" fill="#13A08C"/><text x="425.20000000000005" y="27" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="13" fill="#A9A4BC">工程 Infra</text></g>
+<g class="wob" style="animation-delay:-0.00s;transform-origin:254.4px 70px">
+  <path d="M228.0 70 L210.0 57 Q215.0 70 210.0 83 Z" fill="#E4405F" opacity="0.6"/>
+  <path d="M280.8 70 L298.8 57 Q293.8 70 298.8 83 Z" fill="#E4405F" opacity="0.6"/>
+  <rect x="226.0" y="53" width="56.8" height="34" rx="17" fill="#E4405F"/>
+  <rect x="236.0" y="58" width="23.8" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="254.4" y="75.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Java</text>
+</g><g class="wob" style="animation-delay:-0.37s;transform-origin:395.4px 70px">
+  <path d="M336.8 70 L318.8 57 Q323.8 70 318.8 83 Z" fill="#E4405F" opacity="0.6"/>
+  <path d="M454.0 70 L472.0 57 Q467.0 70 472.0 83 Z" fill="#E4405F" opacity="0.6"/>
+  <rect x="334.8" y="53" width="121.2" height="34" rx="17" fill="#E4405F"/>
+  <rect x="344.8" y="58" width="52.7" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="395.4" y="75.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Spring Boot</text>
+</g><g class="wob" style="animation-delay:-0.74s;transform-origin:550.2px 70px">
+  <path d="M510.0 70 L492.0 57 Q497.0 70 492.0 83 Z" fill="#E4405F" opacity="0.6"/>
+  <path d="M590.4 70 L608.4 57 Q603.4 70 608.4 83 Z" fill="#E4405F" opacity="0.6"/>
+  <rect x="508.0" y="53" width="84.4" height="34" rx="17" fill="#E4405F"/>
+  <rect x="518.0" y="58" width="36.2" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="550.2" y="75.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">MyBatis</text>
+</g><g class="wob" style="animation-delay:-1.11s;transform-origin:677.4px 70px">
+  <path d="M646.4 70 L628.4 57 Q633.4 70 628.4 83 Z" fill="#E4405F" opacity="0.6"/>
+  <path d="M708.4 70 L726.4 57 Q721.4 70 726.4 83 Z" fill="#E4405F" opacity="0.6"/>
+  <rect x="644.4" y="53" width="66.0" height="34" rx="17" fill="#E4405F"/>
+  <rect x="654.4" y="58" width="27.9" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="677.4" y="75.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">MySQL</text>
+</g><g class="wob" style="animation-delay:-1.48s;transform-origin:795.4px 70px">
+  <path d="M764.4 70 L746.4 57 Q751.4 70 746.4 83 Z" fill="#E4405F" opacity="0.6"/>
+  <path d="M826.4 70 L844.4 57 Q839.4 70 844.4 83 Z" fill="#E4405F" opacity="0.6"/>
+  <rect x="762.4" y="53" width="66.0" height="34" rx="17" fill="#E4405F"/>
+  <rect x="772.4" y="58" width="27.9" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="795.4" y="75.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Redis</text>
+</g><g class="wob" style="animation-delay:-1.85s;transform-origin:927.2px 70px">
+  <path d="M882.4 70 L864.4 57 Q869.4 70 864.4 83 Z" fill="#E4405F" opacity="0.6"/>
+  <path d="M972.0 70 L990.0 57 Q985.0 70 990.0 83 Z" fill="#E4405F" opacity="0.6"/>
+  <rect x="880.4" y="53" width="93.6" height="34" rx="17" fill="#E4405F"/>
+  <rect x="890.4" y="58" width="40.3" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="927.2" y="75.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">RocketMQ</text>
+</g><g class="wob" style="animation-delay:-2.22s;transform-origin:254.4px 128px">
+  <path d="M218.8 128 L200.8 115 Q205.8 128 200.8 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <path d="M290.0 128 L308.0 115 Q303.0 128 308.0 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <rect x="216.8" y="111" width="75.2" height="34" rx="17" fill="#4F7BD9"/>
+  <rect x="226.8" y="116" width="32.0" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="254.4" y="133.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Python</text>
+</g><g class="wob" style="animation-delay:-2.59s;transform-origin:386.2px 128px">
+  <path d="M346.0 128 L328.0 115 Q333.0 128 328.0 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <path d="M426.4 128 L444.4 115 Q439.4 128 444.4 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <rect x="344.0" y="111" width="84.4" height="34" rx="17" fill="#4F7BD9"/>
+  <rect x="354.0" y="116" width="36.2" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="386.2" y="133.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">FastAPI</text>
+</g><g class="wob" style="animation-delay:-2.96s;transform-origin:531.8px 128px">
+  <path d="M482.4 128 L464.4 115 Q469.4 128 464.4 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <path d="M581.2 128 L599.2 115 Q594.2 128 599.2 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <rect x="480.4" y="111" width="102.8" height="34" rx="17" fill="#4F7BD9"/>
+  <rect x="490.4" y="116" width="44.5" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="531.8" y="133.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">LangGraph</text>
+</g><g class="wob" style="animation-delay:-0.33s;transform-origin:695.8px 128px">
+  <path d="M637.2 128 L619.2 115 Q624.2 128 619.2 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <path d="M754.4 128 L772.4 115 Q767.4 128 772.4 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <rect x="635.2" y="111" width="121.2" height="34" rx="17" fill="#4F7BD9"/>
+  <rect x="645.2" y="116" width="52.7" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="695.8" y="133.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">LangChain4j</text>
+</g><g class="wob" style="animation-delay:-0.70s;transform-origin:846.0px 128px">
+  <path d="M810.4 128 L792.4 115 Q797.4 128 792.4 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <path d="M881.6 128 L899.6 115 Q894.6 128 899.6 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <rect x="808.4" y="111" width="75.2" height="34" rx="17" fill="#4F7BD9"/>
+  <rect x="818.4" y="116" width="32.0" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="846.0" y="133.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Qdrant</text>
+</g><g class="wob" style="animation-delay:-1.07s;transform-origin:959.4px 128px">
+  <path d="M937.6 128 L919.6 115 Q924.6 128 919.6 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <path d="M981.2 128 L999.2 115 Q994.2 128 999.2 141 Z" fill="#4F7BD9" opacity="0.6"/>
+  <rect x="935.6" y="111" width="47.6" height="34" rx="17" fill="#4F7BD9"/>
+  <rect x="945.6" y="116" width="19.6" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="959.4" y="133.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">RAG</text>
+</g><g class="wob" style="animation-delay:-1.44s;transform-origin:249.8px 186px">
+  <path d="M209.6 186 L191.6 173 Q196.6 186 191.6 199 Z" fill="#F2A51A" opacity="0.6"/>
+  <path d="M290.0 186 L308.0 173 Q303.0 186 308.0 199 Z" fill="#F2A51A" opacity="0.6"/>
+  <rect x="207.6" y="169" width="84.4" height="34" rx="17" fill="#F2A51A"/>
+  <rect x="217.6" y="174" width="36.2" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="249.8" y="191.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">PyTorch</text>
+</g><g class="wob" style="animation-delay:-1.81s;transform-origin:386.2px 186px">
+  <path d="M346.0 186 L328.0 173 Q333.0 186 328.0 199 Z" fill="#F2A51A" opacity="0.6"/>
+  <path d="M426.4 186 L444.4 173 Q439.4 186 444.4 199 Z" fill="#F2A51A" opacity="0.6"/>
+  <rect x="344.0" y="169" width="84.4" height="34" rx="17" fill="#F2A51A"/>
+  <rect x="354.0" y="174" width="36.2" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="386.2" y="191.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">LeRobot</text>
+</g><g class="wob" style="animation-delay:-2.18s;transform-origin:531.8px 186px">
+  <path d="M482.4 186 L464.4 173 Q469.4 186 464.4 199 Z" fill="#F2A51A" opacity="0.6"/>
+  <path d="M581.2 186 L599.2 173 Q594.2 186 599.2 199 Z" fill="#F2A51A" opacity="0.6"/>
+  <rect x="480.4" y="169" width="102.8" height="34" rx="17" fill="#F2A51A"/>
+  <rect x="490.4" y="174" width="44.5" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="531.8" y="191.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">ManiSkill</text>
+</g><g class="wob" style="animation-delay:-2.55s;transform-origin:672.8px 186px">
+  <path d="M637.2 186 L619.2 173 Q624.2 186 619.2 199 Z" fill="#13A08C" opacity="0.6"/>
+  <path d="M708.4 186 L726.4 173 Q721.4 186 726.4 199 Z" fill="#13A08C" opacity="0.6"/>
+  <rect x="635.2" y="169" width="75.2" height="34" rx="17" fill="#13A08C"/>
+  <rect x="645.2" y="174" width="32.0" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="672.8" y="191.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Docker</text>
+</g><g class="wob" style="animation-delay:-2.92s;transform-origin:795.4px 186px">
+  <path d="M764.4 186 L746.4 173 Q751.4 186 746.4 199 Z" fill="#13A08C" opacity="0.6"/>
+  <path d="M826.4 186 L844.4 173 Q839.4 186 844.4 199 Z" fill="#13A08C" opacity="0.6"/>
+  <rect x="762.4" y="169" width="66.0" height="34" rx="17" fill="#13A08C"/>
+  <rect x="772.4" y="174" width="27.9" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="795.4" y="191.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Linux</text>
+</g><g class="wob" style="animation-delay:-0.29s;transform-origin:936.4px 186px">
+  <path d="M882.4 186 L864.4 173 Q869.4 186 864.4 199 Z" fill="#13A08C" opacity="0.6"/>
+  <path d="M990.4 186 L1008.4 173 Q1003.4 186 1008.4 199 Z" fill="#13A08C" opacity="0.6"/>
+  <rect x="880.4" y="169" width="112.0" height="34" rx="17" fill="#13A08C"/>
+  <rect x="890.4" y="174" width="48.6" height="5" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  <text x="936.4" y="191.5" text-anchor="middle" font-family="'Avenir Next','Segoe UI','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Prometheus</text>
+</g>
+</svg>
